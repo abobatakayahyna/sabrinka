@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>для Сабринки — 50 причин</title>
+<meta name="description" content="50 причин, почему Сабринка самая красивая">
+<meta name="theme-color" content="#140310">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<main>
+  <!-- 01 · обложка -->
+  <section class="hero" id="top">
+    <header class="topbar">
+      <a class="logo" href="#top" aria-label="для Сабринки, на главную">
+        <span class="logo__dot" aria-hidden="true">♥</span>
+        <span class="logo__text">для Сабринки</span>
+      </a>
+    </header>
+
+    <div class="hero__stage">
+      <p class="kicker kicker--hero">любимке</p>
+
+      <h1 class="hero__title">
+        <span class="hero__line">ты самая</span>
+        <span class="hero__line chrome">
+          <span class="chrome__ghost" aria-hidden="true">красивая</span>
+          <span class="chrome__fill">красивая</span>
+        </span>
+      </h1>
+
+      <span class="sticker sticker--hero" aria-hidden="true">и очень милая <i>♥</i></span>
+      <span class="heart" aria-hidden="true"></span>
+      <span class="spark spark--1" aria-hidden="true"></span>
+      <span class="spark spark--2" aria-hidden="true"></span>
+
+      <p class="hero__sub">50 причин, почему это так — и все они про тебя.</p>
+      <a class="btn btn--primary hero__cta" href="#eyes">открыть 50 причин <span class="btn__glyph" aria-hidden="true">♥</span></a>
+    </div>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>красивая</span><span>+</span><span>милая</span><span>+</span><span>самая</span><span>+</span><span>любимка</span><span>+</span><span>красивая</span><span>+</span><span>милая</span><span>+</span><span>самая</span><span>+</span><span>любимка</span><span>+</span><span>красивая</span><span>+</span><span>милая</span><span>+</span><span>самая</span><span>+</span><span>любимка</span><span>+</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · глаза → котёнок -->
+  <section class="eyes" id="eyes" aria-label="переход: глаза как у котёнка">
+    <div class="eyes__pin">
+      <header class="topbar topbar--dark">
+        <span class="logo logo--light"><span class="logo__dot">♥</span><span class="logo__text">для Сабринки</span></span>
+        </header>
+
+      <div class="eyes__frame" id="eyeFrame">
+        <div class="eyes__layer eyes__her" id="eyeHer"><img src="assets/eyes.jpg" alt="твои глаза" draggable="false"></div>
+        <div class="eyes__layer eyes__cat" id="eyeCat"><img src="assets/kitten.jpg" alt="котёнок с большими глазами" draggable="false"></div>
+        <span class="eyes__bloom" id="eyeBloom" aria-hidden="true"></span>
+        <span class="eyes__ring" aria-hidden="true"></span>
+      </div>
+
+      <div class="eyes__cap eyes__cap--start" id="capStart">
+        <h2 class="eyes__h">у тебя глаза<br><em>как у котёнка</em></h2>
+        <p class="eyes__sub">листай — и присмотрись</p>
+      </div>
+
+      <div class="eyes__cap eyes__cap--end" id="capEnd">
+        <p class="kicker kicker--dark">внутри</p>
+        <h2 class="eyes__h">и там правда<br><em>кто-то живёт</em></h2>
+        <p class="eyes__sub">а дальше — 50 причин, почему ты самая лучшая ❤️</p>
+      </div>
+
+      <div class="scrollhint" id="scrollHint" aria-hidden="true">
+        <span class="scrollhint__mouse"></span>
+        <span class="scrollhint__text">листай</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 · 50 причин -->
+  <section class="reasons" id="reasons">
+    <header class="topbar">
+      <span class="logo"><span class="logo__dot">♥</span><span class="logo__text">для Сабринки</span></span>
+      <span class="counter-badge"><b id="badgeNum">01</b> / 50</span>
+    </header>
+
+    <div class="reasons__head">
+      <h2 class="reasons__title">50 причин<br><em>почему ты</em></h2>
+      <p class="reasons__hint">тяни карточку — и получишь следующую</p>
+    </div>
+
+    <div class="deck" id="deck">
+      <div class="deck__shadow deck__shadow--2" aria-hidden="true"></div>
+      <div class="deck__shadow deck__shadow--1" aria-hidden="true"></div>
+
+      <article class="card" id="card" aria-live="polite">
+        <span class="card__tag">причина <b id="cardNum">01</b> <i>♥</i></span>
+        <p class="card__text" id="cardText">за твой смех, который лечит любой день</p>
+        <div class="card__foot">
+          <span id="cardLeft">листай, тут ещё 49</span>
+          <span class="card__hearts" aria-hidden="true">♥ ♥ ♥</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="deck__actions">
+      <button class="btn btn--primary" id="nextBtn" type="button">ещё причина <span aria-hidden="true">▾</span></button>
+      <button class="btn btn--ghost" id="shuffleBtn" type="button">перемешать</button>
+    </div>
+
+    <div class="deck__progress">
+      <div class="bar"><i id="bar"></i></div>
+      <span class="deck__count" id="counter">1 из 50 открыто</span>
+    </div>
+  </section>
+
+  <!-- 04 · конец выпуска -->
+  <section class="finale" id="finale">
+    <header class="topbar topbar--dark">
+      <span class="logo logo--light"><span class="logo__dot">♥</span><span class="logo__text">для Сабринки</span></span>
+    </header>
+
+    <div class="finale__stage">
+      <span class="sticker sticker--meow" aria-hidden="true">мяу</span>`n      <span class="finale__cat" aria-hidden="true"><img src="assets/kitten.jpg" alt=""></span>
+      <p class="kicker kicker--dark">это ещё не конец</p>
+      <h2 class="finale__title">продолжение<br><em>следует</em></h2>
+      <p class="finale__sub">список причин не заканчивается — он только начинается.</p>
+      <a class="btn btn--ghost btn--light" href="#top">прочитать ещё раз</a>
+    </div>
+
+    <footer class="finale__foot">
+      <span>сделано для Сабринки</span>
+      <span class="finale__hearts" aria-hidden="true">♥ ♥ ♥</span>
+    </footer>
+  </section>
+</main>
+
+<script src="js/app.js"></script>
+</body>
+</html>
